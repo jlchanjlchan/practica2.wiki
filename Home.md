@@ -10,4 +10,4 @@ Fitxers:
 
 **codis_barri.xlsx**: assignació de barris per districtes de Barcelona.
 
-**M2.951_20182_PRACTICA2.docx **: informe de la pràctica 2
+**M2.951_20182_PRACTICA2.docx**: informe de la pràctica 2
