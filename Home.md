@@ -9,3 +9,5 @@ Fitxers:
 **Libro_mod.csv**: dataset de les dades extretes de habitaclia de la practica 1
 
 **codis_barri.xlsx**: assignació de barris per districtes de Barcelona.
+
+**M2.951_20182_PRACTICA2.docx **: informe de la pràctica 2
